@@ -122,10 +122,10 @@ export default function Ingredients() {
 
         <div className="w-48 h-48 rounded-2xl overflow-hidden bg-white p-2 shadow-md border border-[#D7E6D3] shrink-0">
           <img
-            src="/figma/okra_sliced_seeds.png"
+            src="/figma_landing/okra_fresh_botanical.png"
             onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1597362925123-77861d3fbac7?auto=format&fit=crop&w=600&q=80'; }}
-            alt="Sliced Okra Pods"
-            className="w-full h-full object-cover"
+            alt="Fresh Organic Okra & Botanicals"
+            className="w-full h-full object-cover rounded-xl"
           />
         </div>
       </div>
@@ -156,7 +156,7 @@ export default function Ingredients() {
         <div className="lg:col-span-5 flex justify-center">
           <div className="aspect-square rounded-2xl overflow-hidden shadow-2xl border border-white/10 max-w-sm">
             <img
-              src="/figma/daily_ritual_bottle.png"
+              src="/figma_landing/okra_fresh_botanical.png"
               onError={(e) => { e.currentTarget.src = 'https://images.unsplash.com/photo-1597362925123-77861d3fbac7?auto=format&fit=crop&w=800&q=80'; }}
               alt="Fresh Organic Okra"
               className="w-full h-full object-cover"
