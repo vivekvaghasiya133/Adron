@@ -253,13 +253,6 @@ export default function Home() {
             />
           </div>
         </div>
-
-        {/* Bottom Pagination Indicators matching Figma on clean white strip */}
-        <div className="flex items-center justify-center gap-2.5 py-5 sm:py-6 bg-white">
-          <span className="w-2.5 h-2.5 rounded-full bg-[#1A1A1A]"></span>
-          <span className="w-2.5 h-2.5 rounded-full bg-[#CBD5E1]"></span>
-          <span className="w-2.5 h-2.5 rounded-full bg-[#CBD5E1]"></span>
-        </div>
       </section>
 
       {/* ============================================================== */}
