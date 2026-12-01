@@ -14,7 +14,7 @@ export const fallbackProducts = [
     isBestseller: true,
     isNew: false,
     badge: "Best Seller",
-    sizes: ["250ml", "500ml"],
+    sizes: ["200 ml"],
     image: "/figma_landing/shampoo_showcase_exact.png",
     gallery: [
       "/figma_landing/shampoo_showcase_exact.png",
@@ -43,7 +43,7 @@ export const fallbackProducts = [
     isBestseller: true,
     isNew: false,
     badge: "Popular",
-    sizes: ["150ml", "300ml"],
+    sizes: ["200 ml"],
     image: "/figma_landing/facewash_showcase_exact.png",
     gallery: [
       "/figma_landing/facewash_showcase_exact.png",
@@ -71,7 +71,7 @@ export const fallbackProducts = [
     isBestseller: true,
     isNew: true,
     badge: "Best Seller",
-    sizes: ["30ml", "50ml"],
+    sizes: ["200 ml"],
     image: "/figma_landing/serum_showcase_exact.png",
     gallery: [
       "/figma_landing/serum_showcase_exact.png",
@@ -99,7 +99,7 @@ export const fallbackProducts = [
     isBestseller: true,
     isNew: false,
     badge: "Intense Care",
-    sizes: ["200ml", "400ml"],
+    sizes: ["200 ml"],
     image: "/figma_landing/prod_mask.png",
     gallery: [
       "/figma_landing/prod_mask.png"
@@ -124,7 +124,7 @@ export const fallbackProducts = [
     isBestseller: false,
     isNew: true,
     badge: "New Arrival",
-    sizes: ["250ml"],
+    sizes: ["200 ml"],
     image: "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=800&q=80",
     gallery: [
       "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=800&q=80"
@@ -149,7 +149,7 @@ export const fallbackProducts = [
     isBestseller: false,
     isNew: true,
     badge: "Scalp Therapy",
-    sizes: ["60ml"],
+    sizes: ["200 ml"],
     image: "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=800&q=80",
     gallery: [
       "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=800&q=80"
@@ -227,7 +227,7 @@ export const ShopProvider = ({ children }) => {
   };
 
   const addToCart = (product, size = null, quantity = 1) => {
-    const chosenSize = size || (product.sizes ? product.sizes[0] : 'Standard');
+    const chosenSize = size || (product.sizes ? product.sizes[0] : '200 ml');
     setCart(prev => {
       const existing = prev.find(item => item.productId === product.id && item.size === chosenSize);
       if (existing) {

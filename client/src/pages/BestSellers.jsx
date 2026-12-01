@@ -203,7 +203,7 @@ export default function BestSellers() {
                           image: prod.image,
                           category: prod.category
                         },
-                        '250 ml',
+                        '200 ml',
                         1
                       )
                     }

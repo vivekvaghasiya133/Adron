@@ -58,7 +58,7 @@ export default function ProductDetail() {
     : shampooGallery;
 
   const [activeThumb, setActiveThumb] = useState(0);
-  const [selectedSize, setSelectedSize] = useState(isSerum ? '30 ml' : '250 ml');
+  const [selectedSize, setSelectedSize] = useState('200 ml');
   const [quantity, setQuantity] = useState(1);
 
   // Scalp / Face Before/After comparison slider state
@@ -135,7 +135,7 @@ export default function ProductDetail() {
     }
     setActiveThumb(0);
     setQuantity(1);
-    setSelectedSize(isSerum ? '30 ml' : '250 ml');
+    setSelectedSize('200 ml');
     setSliderPos(50);
   }, [id, products, isSerum]);
 
@@ -507,7 +507,7 @@ export default function ProductDetail() {
                   Select Size:
                 </span>
                 <div className="flex items-center gap-3">
-                  {(isSerum ? ['30 ml', '50 ml'] : ['250 ml', '500 ml']).map((size) => (
+                  {['200 ml'].map((size) => (
                     <button
                       key={size}
                       onClick={() => setSelectedSize(size)}

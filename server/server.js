@@ -203,7 +203,7 @@ app.post('/api/products', async (req, res) => {
     isBestseller: !!isBestseller,
     isNew: true,
     badge: badge || 'New Arrival',
-    sizes: sizes && sizes.length > 0 ? sizes : ['Standard'],
+    sizes: sizes && sizes.length > 0 ? sizes : ['200 ml'],
     image: image || 'https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80',
     gallery: gallery && gallery.length > 0 ? gallery : [image],
     description: description || 'Natural Okra formulation crafted with organic botanicals for deep hydration and radiance.',

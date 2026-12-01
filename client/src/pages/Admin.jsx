@@ -58,7 +58,7 @@ export default function Admin() {
     price: '',
     originalPrice: '',
     badge: 'New Arrival',
-    sizes: '250ml, 500ml',
+    sizes: '200 ml',
     image: 'https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80',
     description: '',
     benefits: 'Cold-pressed Okra mucilage, 100% Vegan & Silicone-free, 72-hour moisture lock',
@@ -131,7 +131,7 @@ export default function Admin() {
       price: p.price,
       originalPrice: p.originalPrice || '',
       badge: p.badge || '',
-      sizes: p.sizes ? p.sizes.join(', ') : '250ml',
+      sizes: p.sizes ? p.sizes.join(', ') : '200 ml',
       image: p.image,
       description: p.description,
       benefits: p.benefits ? p.benefits.join(', ') : '',
@@ -749,7 +749,7 @@ export default function Admin() {
                     type="text"
                     value={formData.sizes}
                     onChange={(e) => setFormData({ ...formData, sizes: e.target.value })}
-                    placeholder="250ml, 500ml"
+                    placeholder="200 ml"
                     className="w-full bg-[#FAF8F5] border border-gray-200 p-2.5 rounded-xl outline-none"
                   />
                 </div>
