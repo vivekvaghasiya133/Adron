@@ -143,94 +143,122 @@ export default function Home() {
     ]
   };
 
+  const heroCopy = (
+    <div className="space-y-3 sm:space-y-3.5 lg:space-y-4 text-left">
+      {/* Huge OKRA + SCIENCE headline with exact Figma color grading (Dark Forest Green to Vibrant Lime) */}
+      <h2 className="text-3xl sm:text-4xl lg:text-[40px] xl:text-[48px] font-black tracking-tight uppercase font-sans leading-none bg-gradient-to-r from-[#2C520D] via-[#5A7E17] to-[#A1C328] bg-clip-text text-transparent inline-block">
+        OKRA + SCIENCE
+      </h2>
+
+      {/* PURE BY NATURE. PROVEN BY SCIENCE. */}
+      <h1 className="font-sans text-2xl sm:text-3xl lg:text-[34px] xl:text-[42px] font-extrabold tracking-tight text-[#18251E] uppercase leading-[1.12]">
+        PURE BY{' '}
+        <span className="relative inline-block">
+          NATURE.
+          {/* Organic double sketched botanical doodle underline matching Figma 1:1 */}
+          <svg
+            className="absolute -bottom-2.5 left-0 w-[106%] h-auto pointer-events-none select-none overflow-visible"
+            viewBox="0 0 160 14"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M 4 11.5 C 36 12.8, 92 9.5, 156 4"
+              stroke="#84A338"
+              strokeWidth="2.5"
+              strokeLinecap="round"
+            />
+            <path
+              d="M 16 6.5 C 48 8, 98 6.8, 134 5.2"
+              stroke="#668820"
+              strokeWidth="1.9"
+              strokeLinecap="round"
+            />
+          </svg>
+        </span>
+        <br />
+        PROVEN BY SCIENCE.
+      </h1>
+
+      {/* Exact Description Paragraph */}
+      <p className="text-[13px] sm:text-[14px] lg:text-[14px] xl:text-[15px] text-[#4A5568] max-w-[460px] leading-relaxed font-sans pt-1">
+        Discover the power of Okra-infused hydration — deeply nourishing, visibly transforming. Powered by nature, perfected by science, infused with Okra, Cucumber & Licorice Extracts.
+      </p>
+
+      {/* SHOP THE SERUM Button */}
+      <div className="pt-2 xl:pt-3">
+        <Link
+          to="/product/okra-serum"
+          className="bg-[#151515] hover:bg-[#2C3E33] text-white text-xs font-bold uppercase tracking-wider px-7 py-3.5 shadow-sm transition-all inline-flex items-center gap-2 group active:scale-95"
+        >
+          SHOP THE SERUM <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+        </Link>
+      </div>
+    </div>
+  );
+
   return (
     <div className="bg-[#FAF9F5] text-[#153323] overflow-x-hidden space-y-16 sm:space-y-20 pb-16">
       {/* ============================================================== */}
       {/* 1. HERO SECTION - 100% 1:1 Pixel Match to Figma Design         */}
       {/* ============================================================== */}
-      <section className="relative overflow-hidden bg-[#F2F4EF] pt-8 sm:pt-12 pb-8">
-        {/* Soft bottom-left decorative foliage blur from Figma */}
-        <div className="absolute -bottom-6 -left-6 w-48 sm:w-64 pointer-events-none select-none z-0 opacity-70">
+      <section className="w-full bg-white">
+        {/* Desktop Full-Bleed Scene: Image 1 as full BG + background-free Okra Boost Box & Bottle on pedestal */}
+        <div className="hidden lg:block relative w-full aspect-[1024/446] overflow-hidden">
           <img
-            src="/figma_landing/hero_leaf_blur.png"
+            src="/figma_landing/hero_bg_pedestal.jpg"
             alt=""
-            className="w-full h-auto"
+            className="absolute inset-0 w-full h-full object-cover object-center select-none pointer-events-none"
           />
+
+          {/* Transparent-BG Hero Product Group aligned directly onto marble pedestal */}
+          <img
+            src="/figma_landing/hero_product_cutout.png"
+            alt="Adron Okra Boost Deep Hydrating Glow Serum on Pedestal"
+            className="absolute select-none pointer-events-none drop-shadow-sm z-10"
+            style={{ left: '53.6%', bottom: '16.5%', width: '25.0%' }}
+          />
+
+          {/* Left Content Column */}
+          <div className="relative z-20 h-full max-w-7xl mx-auto px-6 lg:px-8 flex items-center">
+            <div className="w-[48%] max-w-[520px]">
+              {heroCopy}
+            </div>
+          </div>
         </div>
 
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-6 items-center">
-            {/* Left Content Column */}
-            <div className="lg:col-span-6 space-y-3.5 sm:space-y-4 text-left">
-              {/* Huge OKRA + SCIENCE headline with exact Figma color grading (Dark Forest Green to Vibrant Lime) */}
-              <h2 className="text-3xl sm:text-5xl lg:text-[48px] font-black tracking-tight uppercase font-sans leading-none bg-gradient-to-r from-[#2C520D] via-[#5A7E17] to-[#A1C328] bg-clip-text text-transparent inline-block">
-                OKRA + SCIENCE
-              </h2>
-
-              {/* PURE BY NATURE. PROVEN BY SCIENCE. */}
-              <h1 className="font-sans text-2xl sm:text-4xl lg:text-[42px] font-extrabold tracking-tight text-[#18251E] uppercase leading-[1.12]">
-                PURE BY{' '}
-                <span className="relative inline-block">
-                  NATURE.
-                  {/* Organic double sketched botanical doodle underline matching Figma 1:1 */}
-                  <svg
-                    className="absolute -bottom-2.5 left-0 w-[106%] h-auto pointer-events-none select-none overflow-visible"
-                    viewBox="0 0 160 14"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      d="M 4 11.5 C 36 12.8, 92 9.5, 156 4"
-                      stroke="#84A338"
-                      strokeWidth="2.5"
-                      strokeLinecap="round"
-                    />
-                    <path
-                      d="M 16 6.5 C 48 8, 98 6.8, 134 5.2"
-                      stroke="#668820"
-                      strokeWidth="1.9"
-                      strokeLinecap="round"
-                    />
-                  </svg>
-                </span>
-                <br />
-                PROVEN BY SCIENCE.
-              </h1>
-
-              {/* Exact Description Paragraph */}
-              <p className="text-[13px] sm:text-[14px] lg:text-[15px] text-[#4A5568] max-w-[480px] leading-relaxed font-sans pt-1">
-                Discover the power of Okra-infused hydration — deeply nourishing, visibly transforming. Powered by nature, perfected by science, infused with Okra, Cucumber & Licorice Extracts.
-              </p>
-
-              {/* SHOP THE SERUM Button */}
-              <div className="pt-3">
-                <Link
-                  to="/product/okra-serum"
-                  className="bg-[#151515] hover:bg-[#2C3E33] text-white text-xs font-bold uppercase tracking-wider px-7 py-3.5 shadow-sm transition-all inline-flex items-center gap-2 group active:scale-95"
-                >
-                  SHOP THE SERUM <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                </Link>
-              </div>
-            </div>
-
-            {/* Right Hero Image - Clean Tabletop Pedestal Visual (No Box/Borders) */}
-            <div className="lg:col-span-6 flex justify-center lg:justify-end">
-              <div className="w-full max-w-xl select-none">
-                <img
-                  src="/figma_landing/hero_pedestal_flawless.png"
-                  alt="Adron Okra Boost Deep Hydrating Glow Serum on Pedestal"
-                  className="w-full h-auto object-contain drop-shadow-sm select-none pointer-events-none"
-                />
-              </div>
+        {/* Mobile / Tablet Responsive Hero */}
+        <div className="lg:hidden">
+          <div className="relative overflow-hidden bg-[#F5F7F3] px-4 sm:px-6 pt-8 pb-6">
+            <img
+              src="/figma_landing/hero_bg_pedestal.jpg"
+              alt=""
+              className="absolute inset-0 w-full h-full object-cover object-left opacity-55 select-none pointer-events-none"
+            />
+            <div className="relative z-10 max-w-2xl mx-auto">
+              {heroCopy}
             </div>
           </div>
-
-          {/* Bottom Pagination Indicators matching Figma */}
-          <div className="flex items-center justify-center gap-2.5 pt-6 pb-2">
-            <span className="w-2.5 h-2.5 rounded-full bg-[#1A1A1A]"></span>
-            <span className="w-2.5 h-2.5 rounded-full bg-[#CBD5E1]"></span>
-            <span className="w-2.5 h-2.5 rounded-full bg-[#CBD5E1]"></span>
+          <div className="relative w-full aspect-[1024/446] overflow-hidden">
+            <img
+              src="/figma_landing/hero_bg_pedestal.jpg"
+              alt=""
+              className="absolute inset-0 w-full h-full object-cover object-center select-none pointer-events-none"
+            />
+            <img
+              src="/figma_landing/hero_product_cutout.png"
+              alt="Adron Okra Boost Deep Hydrating Glow Serum on Pedestal"
+              className="absolute select-none pointer-events-none drop-shadow-sm z-10"
+              style={{ left: '53.6%', bottom: '16.5%', width: '25.0%' }}
+            />
           </div>
+        </div>
+
+        {/* Bottom Pagination Indicators matching Figma on clean white strip */}
+        <div className="flex items-center justify-center gap-2.5 py-5 sm:py-6 bg-white">
+          <span className="w-2.5 h-2.5 rounded-full bg-[#1A1A1A]"></span>
+          <span className="w-2.5 h-2.5 rounded-full bg-[#CBD5E1]"></span>
+          <span className="w-2.5 h-2.5 rounded-full bg-[#CBD5E1]"></span>
         </div>
       </section>
 
