@@ -373,19 +373,6 @@ export default function ProductDetail() {
       {/* SECTION 1: HERO / PRODUCT SHOWCASE & PURCHASE (#F4F7EE)   */}
       {/* ========================================================= */}
       <section className="relative w-full bg-[#F4F7EE] pt-6 pb-16 lg:pb-24 overflow-hidden">
-        {/* Floating Okra Pod on Far Right */}
-        <div className="hidden xl:block absolute right-0 top-20 pointer-events-none select-none z-0">
-          <img
-            src={
-              isSerum
-                ? '/figma_landing/serum_hero_floating_okra.png'
-                : '/figma_landing/shampoo_hero_floating_okra.png'
-            }
-            alt=""
-            className="w-48 lg:w-64 h-auto object-contain opacity-90"
-          />
-        </div>
-
         <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           {/* Top Breadcrumb */}
           <nav className="flex items-center gap-2 text-xs text-gray-500 font-normal mb-8 sm:mb-10">
